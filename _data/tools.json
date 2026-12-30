@@ -6512,5 +6512,13 @@
     "pricing": "Free",
     "description": "Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight.",
     "featured": false
+  },
+  {
+    "name": "RechnerKlar",
+    "url": "https://rechnerklar-de.vercel.app",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free German calculators for salary, taxes, loans, benefits and everyday finances, each with formulas, worked examples and current 2026 values.",
+    "featured": false
   }
 ]
